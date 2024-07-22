@@ -82,11 +82,11 @@ We have provided a Figma design template for your travel website. Please follow 
     </div>
     <div>
         <div>SECTION 3</div>
-        <img src="/assets/tb_section_3.png" alt="tb_section_2" style="width:40%;">
+        <img src="/assets/tb_section_3.png" alt="tb_section_3" style="width:40%;">
     </div>
     <div>
         <div>SECTION 4</div>
-        <img src="/assets/tb_section_4.png" alt="tb_section_2" style="width:40%;">
+        <img src="/assets/tb_section_4.png" alt="tb_section_4" style="width:40%;">
     </div>
 </div>    
 
@@ -95,11 +95,11 @@ We have provided a Figma design template for your travel website. Please follow 
 <div style="text-align:center; display:flex">
     <div>
         <div>SECTION 5</div>
-        <img src="/assets/tb_section_5.png" alt="tb_section_1" style="width:40%;">
+        <img src="/assets/tb_section_5.png" alt="tb_section_5" style="width:40%;">
     </div>
     <div>
         <div>SECTION 6</div>
-        <img src="/assets/tb_section_6.png" alt="tb_section_2" style="width:40%;">
+        <img src="/assets/tb_section_6.png" alt="tb_section_6" style="width:40%;">
     </div>
 </div> 
 
@@ -122,11 +122,11 @@ We have provided a Figma design template for your travel website. Please follow 
 <div style="text-align:center; display:flex">
     <div>
         <div>SECTION 3</div>
-        <img src="/assets/tb_section_3.png" alt="tb_section_1" style="width:40%;">
+        <img src="/assets/tb_section_3.png" alt="tb_section_3" style="width:40%;">
     </div>
     <div>
         <div>SECTION 4</div>
-        <img src="/assets/tb_section_4.png" alt="tb_section_2" style="width:40%;">
+        <img src="/assets/tb_section_4.png" alt="tb_section_4" style="width:40%;">
     </div>
 </div> 
 
@@ -135,11 +135,11 @@ We have provided a Figma design template for your travel website. Please follow 
 <div style="text-align:center; display:flex">
     <div>
         <div>SECTION 5</div>
-        <img src="/assets/tb_section_5.png" alt="tb_section_1" style="width:40%;">
+        <img src="/assets/tb_section_5.png" alt="tb_section_5" style="width:40%;">
     </div>
     <div>
         <div>SECTION 6</div>
-        <img src="/assets/tb_section_6.png" alt="tb_section_2" style="width:40%;">
+        <img src="/assets/tb_section_6.png" alt="tb_section_6" style="width:40%;">
     </div>
 </div> 
 
