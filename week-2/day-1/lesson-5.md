@@ -33,4 +33,6 @@ We have provided a Figma design template for your travel website. Please follow 
 7. **Await your code review and make changes where applicable**
 8. **When project is approved, merge into dev branch**
 
+*Remember, you have a MAXIMUM of 3 code reviews per project*
+
 ### You're on your way to creating a stunning travel website! 🚀 Keep coding and exploring! 💻
