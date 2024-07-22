@@ -29,7 +29,8 @@ GitFlow introduces a robust structure to your workflow, ensuring clear separatio
 
 ## GitFlow Workflow
 
-For a better understanding of how to use Gitflow, watch this [video]()
+- For a better understanding of how to use Gitflow, watch this [video]()
+- For using GitFlow for pair programming, watch this [video]()
 
 ## Learning More About GitFlow
 

@@ -1,11 +1,5 @@
 # Lesson 4 - Creating a Comprehensive README for Your Web Development Projects 📝
 
-<div style="text-align:center;">
-
-    <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="README" style="width:30%;">
-
-</div>
-
 ## Learning Objectives
 
 - Understand the importance of a README file in project documentation.
