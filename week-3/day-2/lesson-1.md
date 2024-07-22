@@ -45,6 +45,8 @@ We have provided a Figma design template for your travel website. Please follow 
 10. **Await your code rerview and make changes where applicable**
 11. **When project is approved, merge into dev branch**
 
+*Remember, you have a MAXIMUM of 3 code reviews per project*
+
 ### Exclude the following:
 1. Exclude the Join and Email Address section from your design
 
@@ -78,13 +80,67 @@ We have provided a Figma design template for your travel website. Please follow 
         <div>SECTION 2</div>
         <img src="/assets/tb_section_2.png" alt="tb_section_2" style="width:40%;">
     </div>
+    <div>
+        <div>SECTION 3</div>
+        <img src="/assets/tb_section_3.png" alt="tb_section_2" style="width:40%;">
+    </div>
+    <div>
+        <div>SECTION 4</div>
+        <img src="/assets/tb_section_4.png" alt="tb_section_2" style="width:40%;">
+    </div>
 </div>    
 
 - Team Member B should implement the following for mobile and desktop view
 
+<div style="text-align:center; display:flex">
+    <div>
+        <div>SECTION 5</div>
+        <img src="/assets/tb_section_5.png" alt="tb_section_1" style="width:40%;">
+    </div>
+    <div>
+        <div>SECTION 6</div>
+        <img src="/assets/tb_section_6.png" alt="tb_section_2" style="width:40%;">
+    </div>
+</div> 
+
 ### Teams of Three
 - Team Member A should implement the following for mobile and desktop view
+
+<div style="text-align:center; display:flex">
+    <div>
+        <div>SECTION 1</div>
+        <img src="/assets/tb_section_1.png" alt="tb_section_1" style="width:40%;">
+    </div>
+    <div>
+        <div>SECTION 2</div>
+        <img src="/assets/tb_section_2.png" alt="tb_section_2" style="width:40%;">
+    </div>
+</div> 
+
 - Team Member B should implement the following for mobile and desktop view
+
+<div style="text-align:center; display:flex">
+    <div>
+        <div>SECTION 3</div>
+        <img src="/assets/tb_section_3.png" alt="tb_section_1" style="width:40%;">
+    </div>
+    <div>
+        <div>SECTION 4</div>
+        <img src="/assets/tb_section_4.png" alt="tb_section_2" style="width:40%;">
+    </div>
+</div> 
+
 - Team Member C should implement the following for mobile and desktop view
+
+<div style="text-align:center; display:flex">
+    <div>
+        <div>SECTION 5</div>
+        <img src="/assets/tb_section_5.png" alt="tb_section_1" style="width:40%;">
+    </div>
+    <div>
+        <div>SECTION 6</div>
+        <img src="/assets/tb_section_6.png" alt="tb_section_2" style="width:40%;">
+    </div>
+</div> 
 
 ### You're on your way to creating a stunning Recipe Website! 🚀 Keep coding and exploring! 💻
