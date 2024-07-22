@@ -1,4 +1,4 @@
-# Lesson 3 - Adding Background Pictures or Videos to a Website 🌆🎥
+# Lesson 1 - Adding Background Pictures or Videos to a Website 🌆🎥
 
 ## Learning Objectives
 

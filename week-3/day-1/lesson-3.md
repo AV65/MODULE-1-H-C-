@@ -1,4 +1,4 @@
-# Bootstrap vs. Tailwind CSS: A Comparative Overview
+# Lesson 3 - Bootstrap vs. Tailwind CSS: A Comparative Overview
 
 <div style="text-align:center; display:flex">
     <img src="https://getlogovector.com/wp-content/uploads/2021/01/tailwind-css-logo-vector.png" alt="Tailwind CSS" style="width:40%;">

@@ -1,4 +1,4 @@
-# Lesson 1 - Mastering CSS Shadow Effects for Professional UI/UX 🎨
+# Lesson 5 - Mastering CSS Shadow Effects for Professional UI/UX 🎨
 
 <div style="text-align:center;">
     <img src="https://i.ytimg.com/vi/r0YZvVF0ttI/maxresdefault.jpg" alt="CSS Shadow Effects Example" style="width:40%;">

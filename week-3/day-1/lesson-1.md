@@ -1,4 +1,4 @@
-# Lesson 2 - Introduction to Bootstrap: Building Responsive Websites Made Easy 🚀
+# Lesson 1 - Introduction to Bootstrap: Building Responsive Websites Made Easy 🚀
 
 <div style="text-align:center;">
 

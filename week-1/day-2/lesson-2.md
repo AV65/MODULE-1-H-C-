@@ -1,9 +1,5 @@
 # Lesson 2 - Mastering GitFlow: A Robust Workflow for Collaborative Development 👩‍💻
 
-<div style="text-align:center;">
-    <img src="https://www.atlassian.com/git/images/tutorials/collaborative-workflows/atlassian-gitflow-workflow/hero.svg" alt="GitFlow Workflow" style="width:30%;">
-</div>
-
 ## Learning Objectives
 
 - Understand the GitFlow workflow and how it facilitates structured and efficient collaboration in software development projects.

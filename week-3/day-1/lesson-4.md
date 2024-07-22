@@ -1,4 +1,4 @@
-# Lesson - Mastering CSS Transitions and Animations 🎨✨
+# Lesson 4 - Mastering CSS Transitions and Animations 🎨✨
 
 ## Learning Objectives
 
