@@ -75,7 +75,10 @@ One of the key features of Git is its distributed nature. Each developer maintai
 
 - Check out this [Git & GitHub Tutorial for Beginners](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR) approximately 1 hour and 30 minutes by Netninja for a better understanding of how to use Git/GitHub. Don't hesitate to take notes from the videos.
 
-- You can also watch this [video](https://www.youtube.com/watch?v=xNVM5UxlFSA) by 
+- Watch this [video](https://www.youtube.com/watch?v=xNVM5UxlFSA) by 
 Ihatetomatoes to learn more about how to resolve git conflicts.
+
+- You can also watch this [video](https://www.youtube.com/watch?v=xNVM5UxlFSA) by 
+Umaimah to learn about .
 
 ### You're on your way to becoming a Git and GitHub guru! 🚀 Keep coding and collaborating! 💻
