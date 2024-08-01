@@ -14,7 +14,7 @@
 3. **Create a repo on GitHub using Gitflow and Clone to your PC**: 
     - Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a repo on GitHub and clone it to your local machine using Gitflow
 
-    - Also using the above video as a reference, open the repo directory in VSCode using.
+    - Also using the above video as a reference, open the repo directory in VSCode.
 
 4. **Install Live Server Extension**: Install the Live Server extension in VSCode and enable Auto Save for a good coding experiance. Watch this [video](https://www.youtube.com/watch?v=y4qqQeUDCBQ) for step-by-step guidance.
 
