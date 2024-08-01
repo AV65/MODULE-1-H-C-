@@ -9,7 +9,7 @@
 1. **Set Up Your Environment**: Ensure you have Visual Studio Code (VSCode) installed on your computer. If not, download and install it from [here](https://code.visualstudio.com/).
 
 2. **Install Git**:
-    - Install Git. Download and install it from [here](https://git-scm.com/downloads)
+    - Download and install it from [here](https://git-scm.com/downloads)
 
 3. **Create a repo on GitHub using Gitflow and Clone to your PC**: 
     - Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a repo on GitHub and clone it to your local machine using Gitflow
