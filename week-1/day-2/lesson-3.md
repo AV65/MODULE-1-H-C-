@@ -16,7 +16,8 @@
 
     - Also using the above video as a reference, open the repo directory in VSCode.
 
-4. **Install Live Server Extension**: Install the Live Server extension in VSCode and enable Auto Save for a good coding experiance. Watch this [video](https://www.youtube.com/watch?v=y4qqQeUDCBQ) for step-by-step guidance.
+4. **Install Live Server Extension**: 
+Install the Live Server extension in VSCode and enable Auto Save for a good coding experiance. Watch this [video](https://www.youtube.com/watch?v=y4qqQeUDCBQ) for step-by-step guidance.
 
 5. **Create an HTML File**:
     - Open VSCode and create a new file.
