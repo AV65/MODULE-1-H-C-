@@ -8,9 +8,17 @@
 
 1. **Set Up Your Environment**: Ensure you have Visual Studio Code (VSCode) installed on your computer. If not, download and install it from [here](https://code.visualstudio.com/).
 
-2. **Install Live Server Extension**: Install the Live Server extension in VSCode. You can find it in the Extensions view (click the Extensions icon on the Sidebar or press `Ctrl+Shift+X`).
+2. **Install Git**:
+    - Install Git. Download and install it from [here](https://git-scm.com/downloads)
 
-3. **Create an HTML File**:
+3. **Create a repo on GitHub using Gitflow and Clone to your PC**: 
+    - Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a repo on GitHub and clone it to your local machine using Gitflow
+
+    - Also using the above video as a reference, open the repo directory in VSCode using.
+
+4. **Install Live Server Extension**: Install the Live Server extension in VSCode and enable Auto Save for a good coding experiance. Watch this [video](https://www.youtube.com/watch?v=y4qqQeUDCBQ) for step-by-step guidance.
+
+5. **Create an HTML File**:
     - Open VSCode and create a new file.
     - Save the file as `index.html`.
     - Add the following code to your `index.html` file:
@@ -29,7 +37,7 @@
         </html>
         ```
 
-4. **Create a CSS File**:
+6. **Create a CSS File**:
     - In the same directory as your `index.html` file, create another new file.
     - Save the file as `styles.css`.
     - Add the following code to your `styles.css` file:
@@ -39,55 +47,120 @@
         }
         ```
 
-5. **Run Your Project**:
+7. **Run Your Project**:
     - Open your `index.html` file in VSCode.
-    - Right-click on the `index.html` file and select "Open with Live Server". Your default web browser should open, displaying your HTML file.
+    - Right-click on the `index.html` file and select "Open with Live Server". You can also use the little `Live Server` icon shown in the video above. Your default web browser should open, displaying your HTML file.
     - Verify that the text "Hello SHEros" appears in blue color.
 
-6. **Use GitFlow to Implement the Project**:
-    - **Initialize a Git Repository**: 
+8. **Link your VSCode to GitHUb**:
+    - **Open your terminal in VSCode**: 
+
+   - *Windows/Linux*: Go to the top menu and select `Terminal > New Terminal`.
+   - *Mac*: Go to the top menu and select `View > Terminal`.
+
+    ##### Using Keyboard Shortcuts
+
+   - *Windows/Linux*: Press Ctrl + ` (backtick).
+   - *Mac*: Press Cmd + Shift + ` (backtick).
+
+    - **Set your username**:
         ```sh
-        git init
-        git add .
-        git commit -m "Initial commit"
+        git config --global user.name "Your Name"
         ```
 
-    - **Create a Feature Branch**:
+    - **Set your email**:
         ```sh
-        git checkout -b feature/create-html-css
+        git config --global user.email "your.email@example.com"
         ```
 
-    - **Develop Your Project**:
-        - Create your `index.html` and `styles.css` files as described above.
-        - Add and commit your changes:
-            ```sh
-            git add index.html styles.css
-            git commit -m "Add HTML and CSS files with Hello SHEros heading"
-            ```
+9. **Create a Pull Request**:
+       Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a Pull Request.
 
-    - **Merge Your Feature Branch**:
-        - Switch to the `develop` branch and merge your feature branch:
-            ```sh
-            git checkout develop
-            git merge feature/create-html-css
-            ```
 
-7. **Create a Pull Request on GitHub**:
-    - Push your branches to GitHub:
-        ```sh
-        git remote add origin <your-github-repository-url>
-        git push -u origin develop
-        git push origin feature/create-html-css
-        ```
-
-    - Open GitHub and create a Pull Request from your `feature/create-html-css` branch into the `develop` branch.
-    - Request a review from your instructor or peers.
-
-8. **Submit Your Work**:
+10. **Submit Your Work**:
     - Ensure your project is correctly displaying "Hello SHEros" in blue.
-    - Save your work and be prepared to present your code and the output to your instructor or peers.
+    - Submit the Pull Request link
 
-**NOTE:** If you are unfamiliar with using VSCode or the Live Server extension, visit this [link](https://www.youtube.com/watch?v=5lX9gQqjQ5w) for a tutorial on how to set up and use Live Server. For a guide on using GitFlow and creating pull requests, watch this [video](#).
 
 ### You're making excellent progress! Keep up the great work SHEro!🚀
-fgv
+
+
+
+
+
+
+
+
+1. **Set Up Your Environment**: Ensure you have Visual Studio Code (VSCode) installed on your computer. If not, download and install it from [here](https://code.visualstudio.com/).
+
+2. **Install Git**:
+    - Install Git. Download and install it from [here](https://git-scm.com/downloads)
+
+3. **Install Live Server Extension**: Install the Live Server extension in VSCode and enable Auto Save for a good coding experiance. Watch this [video](https://www.youtube.com/watch?v=y4qqQeUDCBQ) for step-by-step guidance.
+
+4. **Create an HTML File**:
+    - Open VSCode and create a new file.
+    - Save the file as `index.html`.
+    - Add the following code to your `index.html` file:
+        ```html
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>My First HTML Page</title>
+            <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+            <h1>Hello SHEros</h1>
+        </body>
+        </html>
+        ```
+
+5. **Create a CSS File**:
+    - In the same directory as your `index.html` file, create another new file.
+    - Save the file as `styles.css`.
+    - Add the following code to your `styles.css` file:
+        ```css
+        h1 {
+            color: blue;
+        }
+        ```
+
+6. **Run Your Project**:
+    - Open your `index.html` file in VSCode.
+    - Right-click on the `index.html` file and select "Open with Live Server". You can also use the little `Live Server` icon shown in the video above. Your default web browser should open, displaying your HTML file.
+    - Verify that the text "Hello SHEros" appears in blue color.
+
+
+
+7. **Configure Git**:
+    - **Open your terminal in VSCode**: 
+
+   - *Windows/Linux*: Go to the top menu and select `Terminal > New Terminal`.
+   - *Mac*: Go to the top menu and select `View > Terminal`.
+
+    ##### Using Keyboard Shortcuts
+
+   - *Windows/Linux*: Press Ctrl + ` (backtick).
+   - *Mac*: Press Cmd + Shift + ` (backtick).
+
+    - **Set your username**:
+        ```sh
+        git config --global user.name "Your Name"
+        ```
+
+    - **Set your email**:
+        ```sh
+        git config --global user.email "your.email@example.com"
+        ```
+
+8. **Use Gitflow to create a Pull Request**:
+       Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a Pull Request
+
+9. **Submit Your Work**:
+    - Ensure your project is correctly displaying "Hello SHEros" in blue.
+    - Submit the Pull Request link
+
+
+### You're making excellent progress! Keep up the great work SHEro!🚀
