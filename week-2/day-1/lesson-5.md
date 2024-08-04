@@ -1,4 +1,4 @@
-# Project: Design a Travel Website 🌍 (Desktop View)
+# Project: Design a Travel Website 🌍 (Mobile View)
 
 ## Sneak peek: your travel website
 
@@ -8,12 +8,12 @@
 
 ## Learning Objectives
 
-- Add the desktop view to a mobile first website to make it fully responsive.
+- Add the mobile view to a desktop-first website to make it fully responsive.
 
 
 ## Description
 
-By now, you should aleady have the mobile view of the travel website. This project requires you to add the tablet and desktop view as provided in the figma design. Remember to use Media Queries to inject various break points to make the website responsive.
+By now, you should aleady have the desktop view of the travel website. This project requires you to add the tablet and mobile view as provided in the figma design. Remember to use Media Queries to inject various break points to make the website responsive.
 
 ## Figma Design Template
 
@@ -24,12 +24,12 @@ We have provided a Figma design template for your travel website. Please follow 
 
 ### Project Breakdown:
 
-1. **Add the Desktop view to the website as specified in the Figma design**
+1. **Add the Mobile view to the website as specified in the Figma design**
 2. **Add any travel video of your choice to the video placeholder in the figma design**
 3. **Remember to create feature branches as specified by GitFlow**
 4. **Add a professional READ ME file to the project**
 5. **Deploy the project on Render.com**
-6. **When you are done, create a Pull Request with professional messages and submit the link**
+6. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://www.figma.com/design/EA4V1jEYT2hvzcIiMaoa2U/Travel-Landing-Page---Mobile-%26-Desktop-Version-Responsive-(Community)?node-id=1-522&t=CYIbW4OGtzsfRAym-1)**
 7. **Await your code review and make changes where applicable**
 8. **When project is approved, merge into dev branch**
 

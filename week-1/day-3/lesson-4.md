@@ -1,4 +1,4 @@
-# Project: Design a Travel Website 🌍 (Mobile View)
+# Project: Design a Travel Website 🌍 (Desktop View)
 
 ## Sneak peek: your travel website
 
@@ -26,7 +26,7 @@ By following the Figma design provided, you will create a travel website that lo
 
 We have provided a Figma design template for your travel website. Please follow this design precisely to ensure consistency and accuracy. 
 
-- **[Travel Landing Page - Mobile & Desktop Version (Responsive)](https://www.figma.com/community/file/1383381592193568758/travel-landing-page-mobile-desktop-version-responsive)**
+- **[Travel Landing Page - Mobile & Desktop Version (Responsive)](https://www.figma.com/design/EA4V1jEYT2hvzcIiMaoa2U/Travel-Landing-Page---Mobile-%26-Desktop-Version-Responsive-(Community)?node-id=1-522&t=CYIbW4OGtzsfRAym-1)**
 
 
 ### Project Breakdown:
@@ -36,12 +36,12 @@ We have provided a Figma design template for your travel website. Please follow 
 3. **Clone the repo to your local repository**
 4. **Open the Figma design**
 5. **Navigate to Hi-Fi Design to view the details of the UI**
-    **NOTE: You are to implement the mobile view ONLY (Mobile first approach)**
-6. **Exclude the search bar from your design**
+    **NOTE: You are to implement the desktop view ONLY (Desktop First Approach)**
+6. **Implement the Figma design from scratch using your favorite IDE.**
 7. **Make as many commits as you progress in your implementation.**
 8. **Remember to use HTML semantics as much as possible**
 9. **Remember to create feature branches as specified by GitFlow**
-10. **When you are done, create a Pull Request with professional messages and submit the link**
+10. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
 11. **Await your code rerview and make changes where applicable**
 12. **When project is approved, merge into dev branch**
 
