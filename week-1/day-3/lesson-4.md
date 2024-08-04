@@ -10,7 +10,7 @@
 
 - Use Git, GitHub and GitFlow professionally.
 - Understand how to parse a Figma design to create a UI.
-- Build a responsive travel website starting with the mobile version.
+- Build a responsive travel website starting with the desktop version.
 - Ensure the website matches the provided Figma design precisely.
 - Make professional commits using best practices.
 - Create a Pull Request.
@@ -18,9 +18,9 @@
 
 ## Description
 
-Your travel website project is an opportunity to showcase your ability to build a responsive website from scratch using a mobile-first approach. This project will help you demonstrate your skills in web development, design interpretation, and responsive design techniques.
+Your travel website project is an opportunity to showcase your ability to build a responsive website from scratch using a desktop-first approach. This project will help you demonstrate your skills in web development, design interpretation, and responsive design techniques.
 
-By following the Figma design provided, you will create a travel website that looks exactly like the template. This will include creating the mobile version first, and later expanding to a desktop version.
+By following the Figma design provided, you will create a travel website that looks exactly like the template. This will include creating the desktop version first, and later expanding to a mobile version.
 
 ## Figma Design Template
 
