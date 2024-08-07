@@ -1,4 +1,4 @@
-# Project: Recipe Website 🍰 (Mobile & Desktop View)
+# Project: 
 
 ## Sneak peek: Recipe Website
 
