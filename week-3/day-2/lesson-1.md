@@ -1,6 +1,6 @@
 # Project: 
 
-## Sneak peek: Recipe Website
+## Sneak peek: 
 
 <div style="text-align:center;">
     <img src="/assets/tastebit.png" alt="TasteBit Website" style="width:50%;">
