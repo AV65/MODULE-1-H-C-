@@ -26,7 +26,7 @@ Figma is a web-based design tool used for interface design, prototyping, and col
 
 ### Learn More
 
-- Watch this [Video](https://www.youtube.com/playlist?list=PL0-e1OMq5RP4BIrTQPrqu6Jxsfp94xK8Z) by GTCoding where he shows how to import custom fonts, download pictures and icons from Figma and how to use CSS variables for color consistency.
+- Watch this [Video](https://www.youtube.com/watch?v=cGYUT0xkmaU&list=PL0-e1OMq5RP4BIrTQPrqu6Jxsfp94xK8Z&index=2) by GTCoding where he shows how to import custom fonts, download pictures and icons from Figma and how to use CSS variables for color consistency.
 
 ### NOTE:
 
