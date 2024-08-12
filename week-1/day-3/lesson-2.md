@@ -26,7 +26,7 @@ Figma is a web-based design tool used for interface design, prototyping, and col
 
 ### Learn More
 
-- Also, watch **videos 1 to 7** from this [Playlist](https://www.youtube.com/playlist?list=PL0-e1OMq5RP4BIrTQPrqu6Jxsfp94xK8Z) by GTCoding where he shows how to build a complete responsive website from Figma design.
+<!-- - Also, watch **videos 1 to 7** from this [Playlist](https://www.youtube.com/playlist?list=PL0-e1OMq5RP4BIrTQPrqu6Jxsfp94xK8Z) by GTCoding where he shows how to build a complete responsive website from Figma design. -->
 
 ### NOTE:
 
