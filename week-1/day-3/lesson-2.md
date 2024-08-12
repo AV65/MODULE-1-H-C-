@@ -1,37 +1,136 @@
-# Lesson 2 - Using Figma to Build Responsive Websites 🖌️
-
-<div style="text-align:center;">
-    <img src="https://s3-alpha.figma.com/hub/file/1083024802/0a31b6d9-3291-4610-8172-502d7d0ec207-cover.png" alt="Figma Responsive Design" style="width:40%;">
-</div>
+# Lesson 3 - Mastering Relative and Absolute Sizes in Web Design 📏
 
 ## Learning Objectives
 
-- Understand the basics of Figma and its importance in designing responsive websites.
-- Learn how to adapt and utilize pre-made Figma designs for responsive web development.
+- Understand the difference between relative and absolute units in web design.
+- Learn how to effectively use `em`, `rem`, `px`, `%`, `vw`, and `vh` units.
+- Emphasize the importance of using percentages (`%`) for responsive design.
+- Understand when and how to use `px` for vertical spacing without affecting responsiveness.
 
-### What is Figma? 🤔
+### What are Relative and Absolute Sizes? 🤔
 
-Figma is a web-based design tool used for interface design, prototyping, and collaboration. It allows designers to create and share designs in real-time, making it an invaluable tool for modern web and mobile development.
+In web design, the size of elements can be defined using different units. These units can be broadly categorized into two types: **absolute** and **relative**.
 
-### Why Use Figma for Responsive Design?
+- **Absolute Units**: These units have a fixed size and are not affected by the context in which they are used. The most common absolute unit is `px` (pixels).
+- **Relative Units**: These units are relative to another value, such as the size of the parent element or the root element (`<html>`). Common relative units include `em`, `rem`, `%`, `vw`, and `vh`.
 
-1. **Collaborative Design**: Figma supports real-time collaboration, enabling multiple designers and stakeholders to work on the same project simultaneously.
-2. **Consistency**: Figma's components and styles ensure a consistent design system across all screens and devices.
-3. **Prototyping**: Figma allows you to create interactive prototypes to visualize how your design will behave on different devices.
-4. **Efficiency**: Figma's auto-layout and responsive resizing features streamline the design process, making it easier to adapt designs to various screen sizes.
+### Exploring Different Units
 
-### How You Will Use Pre-made Figma Designs
+1. **Pixels (`px`)**:
+    - **Absolute Unit**: `px` is an absolute unit that represents a fixed number of pixels.
+    - **Usage**: Best used for defining vertical spacing (like padding and margins) because it provides precise control and does not affect responsiveness.
+    - **Example**: 
 
-- For the projects you will be executing, you will receive a link to a Figma design where you can view the UI of the website. This Figma link will also contain assets, font colors, styles, and other design details. You will use these pre-made designs to build your projects and create Pull Requests on GitHub for code review.
+    ```css
+    .element {
+        margin-top: 20px;
+    }
+    ```
+
+    - **Explanation**: Here, the margin above the element will always be 20 pixels, regardless of screen size.
+
+2. **Percentages (`%`)**:
+    - **Relative Unit**: `%` is a relative unit that defines size based on the parent element's dimensions.
+    - **Usage**: Highly recommended for creating responsive designs, as it allows elements to resize based on the parent container or viewport.
+    - **Example**:
+
+    ```css
+    .element {
+        width: 50%;
+    }
+    ```
+
+    - **Explanation**: The element will take up 50% of its parent container's width. If the parent container changes size, the element will adjust accordingly, making it responsive.
+
+3. **EM (`em`)**:
+    - **Relative Unit**: `em` is relative to the font size of the element itself or its parent.
+    - **Usage**: Commonly used for font sizes and spacing, but can be tricky when used in nested elements, as its value compounds.
+    - **Example**:
+
+    ```css
+    .element {
+        font-size: 1.5em;
+    }
+    ```
+
+    - **Explanation**: If the parent element's font size is 16px, this element will have a font size of 24px (1.5 times 16px).
+
+4. **REM (`rem`)**:
+    - **Relative Unit**: `rem` is relative to the font size of the root element (`<html>`).
+    - **Usage**: Preferred over `em` for consistent scaling across the entire document, since it doesn’t compound in nested elements.
+    - **Example**:
+
+    ```css
+    .element {
+        font-size: 1.5rem;
+    }
+    ```
+
+    - **Explanation**: If the root font size is 16px, this element's font size will be 24px.
+
+5. **Viewport Width (`vw`) and Viewport Height (`vh`)**:
+    - **Relative Units**: `vw` and `vh` are relative to the viewport's width and height, respectively.
+    - **Usage**: Useful for full-screen elements or making elements that scale with the viewport size.
+    - **Example**:
+
+    ```css
+    .element {
+        height: 50vh;
+    }
+    ```
+
+    - **Explanation**: The element's height will be 50% of the viewport's height.
+
+### The Power of Percentages in Responsive Design
+
+Percentages are incredibly powerful when creating responsive layouts. They allow your elements to fluidly adapt to the size of their parent containers, making your designs more flexible and adaptive across different screen sizes.
+
+**Example:**
+
+```css
+.container {
+    width: 80%; /* Takes 80% of the viewport width */
+    margin: 0 auto; /* Centers the container horizontally */
+}
+
+.column {
+    width: 30%; /* Each column takes 30% of the parent container's width */
+    float: left;
+    margin-right: 5%;
+}
+
+.column:last-child {
+    margin-right: 0; /* Removes the margin on the last column */
+}
+```
+
+**Explanation:**
+- The `.container` width is set to 80% of the viewport, making it responsive.
+- The `.column` elements take up 30% of the parent container, and the layout will adjust depending on the container's width. This approach is ideal for building responsive grids.
+
+### When to Use `px` for Vertical Spacing
+
+While percentages are great for width and overall responsiveness, using `px` for vertical spacing like margins and padding can provide consistency across devices:
+
+```css
+.element {
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+```
+
+**Explanation:**
+- The top margin will always be 20px, and the bottom padding will always be 10px, regardless of the screen size. This precise control ensures consistent spacing across various devices.
 
 ### Learn More
 
-<!-- - Also, watch **videos 1 to 7** from this [Playlist](https://www.youtube.com/playlist?list=PL0-e1OMq5RP4BIrTQPrqu6Jxsfp94xK8Z) by GTCoding where he shows how to build a complete responsive website from Figma design. -->
+- **To delve deeper into the use of relative and absolute units, check out this [W3Schools Guide](https://www.w3schools.com/cssref/css_units.asp).**
+- **Watch the [CSS Units Explained Video](https://www.youtube.com/watch?v=N5wpD9Ov_To) by Kevin Powell for a more visual explanation.**
 
 ### NOTE:
 
-*1- Watching the entire playlist is encouraged but **NOT MANDATORY** as videos 1 to 7 presents the general idea.*
+*1- Embrace the use of percentages (`%`) when designing responsive websites. It ensures that your layouts are flexible and adaptable across different devices.*
 
-*2- Every Figma design comes with its own dynamism. The goal here is to learn how to navigate your way around things like **downloading images and icons**, using **Custom Fonts** etc*
+*2- Remember that `px` is still your friend when you need precise control over vertical spacing, such as padding and margins.*
 
-*3- The use of **CSS Variables** is **NOT MANDATORY** for all projects. However, it helps to facilitate consistency*
+*3- Combining relative and absolute units effectively will help you create both visually appealing and functional designs.* 
