@@ -1,4 +1,4 @@
-# Lesson 3 - Mastering Relative and Absolute Sizes in Web Design 📏
+# Lesson 2 - Mastering Relative and Absolute Sizes in Web Design 📏
 
 ## Learning Objectives
 
