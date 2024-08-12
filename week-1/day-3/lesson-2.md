@@ -125,7 +125,7 @@ While percentages are great for width and overall responsiveness, using `px` for
 ### Learn More
 
 - **To delve deeper into the use of relative and absolute units, check out this [W3Schools Guide](https://www.w3schools.com/cssref/css_units.asp).**
-- **Watch the [Relative Sizes, Percentage %](https://www.youtube.com/watch?v=HdSm-aDTes8) by ColorCode for a more visual explanation on why you should use percentages and watch this [video]() to know why `RM` or `REM` should be used carefully.**
+- **Watch the [Relative Sizes, Percentage %](https://www.youtube.com/watch?v=HdSm-aDTes8) by ColorCode for a more visual explanation on why you should use percentages and watch this [video](https://www.youtube.com/watch?v=N4Mt32GkBSI) to know why `RM` or `REM` should be used carefully.**
 
 ### NOTE:
 
