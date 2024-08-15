@@ -1,7 +1,7 @@
 # Lesson 5 - Introduction to SASS: Supercharging Your CSS 🚀
 
 <div style="text-align:center;">
-    <img src="https://sass-lang.com/assets/img/styleguide/seal-color-aef0354c.png" alt="SASS" style="width:40%;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR01L6Jq6BvPIjmhTliTvigg2nAADj_Z-cfPw&s" alt="SASS" style="width:30%;">
 </div>
 
 ## Learning Objectives
