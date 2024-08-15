@@ -78,7 +78,6 @@ One of the key features of Git is its distributed nature. Each developer maintai
 - Watch this [video](https://www.youtube.com/watch?v=xNVM5UxlFSA) by 
 Ihatetomatoes to learn more about how to resolve git conflicts.
 
-- You can also watch this [video](https://www.youtube.com/watch?v=xNVM5UxlFSA) by 
-Umaimah to learn about .
+
 
 ### You're on your way to becoming a Git and GitHub guru! 🚀 Keep coding and collaborating! 💻
