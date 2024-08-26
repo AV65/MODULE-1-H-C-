@@ -1,7 +1,7 @@
 # Lesson 4 - Using Figma to Build Responsive Websites 🖌️
 
 <div style="text-align:center;">
-    <img src="https://s3-alpha.figma.com/hub/file/1083024802/0a31b6d9-3291-4610-8172-502d7d0ec207-cover.png" alt="Figma Responsive Design" style="width:40%;">
+    <img src="https://img.freepik.com/free-vector/flat-design-responsive-website-design_23-2149489189.jpg" alt="Figma Responsive Design" style="width:40%;">
 </div>
 
 ## Learning Objectives
