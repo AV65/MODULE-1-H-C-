@@ -81,7 +81,12 @@
 
 10. **Submit Your Work**:
     - Ensure your project is correctly displaying "Hello SHEros" in blue.
-    - Submit the Pull Request link
+    - Submit the Pull Request by clicking this [LINK](https://elevatehercohort.com.ng/submission/)
+
+11. **Await your code rerview and make changes where applicable**
+12. **When project is approved, merge into dev branch**
+
+*Remember, you have a MAXIMUM of 3 code reviews per project*
 
 
 ### You're making excellent progress! Keep up the great work SHEro!🚀
