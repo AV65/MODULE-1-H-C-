@@ -125,12 +125,12 @@ While percentages are great for width and overall responsiveness, using `px` for
 ### Learn More
 
 - **To delve deeper into the use of relative and absolute units, check out this [W3Schools Guide](https://www.w3schools.com/cssref/css_units.asp).**
-- **Watch the [Relative Sizes, Percentage %](https://www.youtube.com/watch?v=HdSm-aDTes8) by ColorCode for a more visual explanation on why you should use percentages and watch this [video](https://www.youtube.com/watch?v=N4Mt32GkBSI) to know why `RM` or `REM` should be used carefully.**
+- **Watch the [Relative Sizes, Percentage %](https://www.youtube.com/watch?v=HdSm-aDTes8) by ColorCode for a more visual explanation on how to use percentages and watch this [video](https://www.youtube.com/watch?v=N4Mt32GkBSI) to know why `REM` is better than `RM`.**
 
 ### NOTE:
 
-*1- Embrace the use of percentages (`%`) when designing responsive websites. It ensures that your layouts are flexible and adaptable across different devices.*
+*1- There are scenarios where the use of percentages (`%`) are extremely important. It can also present a drawback in certain use cases as well. Hence, understanding how they work is very important and is something you would learn more and more as you progress in your career*
 
-*2- Remember that `px` is still your friend when you need precise control over vertical spacing, such as padding and margins.*
+*2- Remember that `px` and `rem` are still your friends when you need precise control, such as padding and margins.*
 
 *3- Combining relative and absolute units effectively will help you create both visually appealing and functional designs.* 
