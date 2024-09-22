@@ -1,4 +1,4 @@
-# Project: Design a Travel Website 🌍 (Desktop View)
+# Project: Design a Travel Website 🌍 (Mobile View)
 
 ## Sneak peek: your travel website
 
@@ -10,7 +10,7 @@
 
 - Use Git, GitHub and GitFlow professionally.
 - Understand how to parse a Figma design to create a UI.
-- Build a responsive travel website starting with the desktop version.
+- Build a responsive travel website starting with the mobile version.
 - Ensure the website matches the provided Figma design precisely.
 - Make professional commits using best practices.
 - Create a Pull Request.
@@ -18,9 +18,9 @@
 
 ## Description
 
-Your travel website project is an opportunity to showcase your ability to build a responsive website from scratch using a desktop-first approach. This project will help you demonstrate your skills in web development, design interpretation, and responsive design techniques.
+Your travel website project is an opportunity to showcase your ability to build a responsive website from scratch using a mobile-first approach. This project will help you demonstrate your skills in web development, design interpretation, and responsive design techniques.
 
-By following the Figma design provided, you will create a travel website that looks exactly like the template. This will include creating the desktop version first, and later expanding to a mobile version.
+By following the Figma design provided, you will create a travel website that looks exactly like the template. This will include creating the mobile version first, and later expanding to a desktop version.
 
 ## Figma Design Template
 
@@ -36,7 +36,7 @@ We have provided a Figma design template for your travel website. Please follow 
 3. **Clone the repo to your local repository**
 4. **Open the Figma design**
 5. **Navigate to Hi-Fi Design to view the details of the UI**
-    **NOTE: You are to implement the desktop view ONLY (Desktop First Approach)**
+    **NOTE: You are to implement the mobile view ONLY (Mobile First Approach)**
 6. **Implement the Figma design from scratch using your favorite IDE.**
 7. **Make as many commits as you progress in your implementation.**
 8. **Remember to use HTML semantics as much as possible**
