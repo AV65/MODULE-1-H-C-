@@ -95,7 +95,7 @@ body {
 ## Resources
 
 - **Article on Media Queries:** [CSS-Tricks: A Complete Guide to CSS Media Queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/)
-- **Playlist on Responsive Web Design:** [Responsive Web Design Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hH1tAjyUPZPjbj-7s200a4). Note that CSS Grid was used in this playlist. It is a plus to know how to use CSS Grid when building responsive web designs. Although you can also use Flex Box, CSS Grid sometimes come in handy. To learn more about CS Grid, what this playlist by [NetNinja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY)
+- **Playlist on Responsive Web Design:** [Responsive Web Design Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hH1tAjyUPZPjbj-7s200a4). Note that CSS Grid was used in this playlist. It is a plus to know how to use CSS Grid when building responsive web designs. Although you can also use Flex Box, CSS Grid sometimes come in handy. To learn more about CSS Grid, watch this playlist by [NetNinja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY)
 
 ## Summary
 
