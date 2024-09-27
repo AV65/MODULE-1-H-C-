@@ -75,6 +75,19 @@
         git config --global user.email "your.email@example.com"
         ```
 
+    - **To check if your name has been set correctly, use the command below**:
+        ```sh
+        git config user.name
+        ```
+
+    - **To check if your email has been set correctly, use the command below**:
+        ```sh
+        git config user.email
+        ```
+    
+    **NOTE:** When you attempt to push to GitHub, an authentication will require you to sign into GitHub on your web browser, so go ahead and do so
+    
+
 9. **Create a Pull Request**:
        Using the guide from this [video](https://drive.google.com/file/d/1bAJ4I5g0iQU2zAYqjt2uR6Gp5SKZkgiu/view?usp=drive_link), create a Pull Request.
 
