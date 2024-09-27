@@ -153,7 +153,10 @@ Below is an example of a typical webpage layout using HTML5 semantic elements. T
 
 ### Learn More
 
-- To learn more about HTML Semantics, visit this [link](https://www.w3schools.com/html/html5_semantic_elements.asp) by W3Schools.com.
-- Also watch the [video](https://www.youtube.com/watch?v=bOUhq46fd5g) by ByteGrad on Why & When to Use Semantic HTML Elements over Divs.
+- For a refresher on HTML and CSS, watch this [PLAYLIST](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ivBf_eKCPIAYXWzLlPAm6G) by NetNinja.
+
+- To learn more about HTML Semantics, visit this [LINK](https://www.w3schools.com/html/html5_semantic_elements.asp) by W3Schools.com.
+
+- Also watch the [VIDEO](https://www.youtube.com/watch?v=bOUhq46fd5g) by ByteGrad on Why & When to Use Semantic HTML Elements over Divs.
 
 ### You are becoming a HTML SHEro! 🌟 You can move to the next lesson 😊
