@@ -24,14 +24,27 @@ We have provided a Figma design template for your travel website. Please follow 
 
 ### Project Breakdown:
 
-1. **Add the desktop view to the website as specified in the Figma design**
-2. **Add any travel video of your choice to the video placeholder in the figma design**
-3. **Remember to create feature branches as specified by GitFlow**
-4. **Add a professional READ ME file to the project**
-5. **Deploy the project on Render.com**
-6. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
-7. **Await your code review and make changes where applicable**
-8. **When project is approved, merge into dev branch**
+---
+
+1. **Add desktop view design**: Implement the desktop view of the website as specified in the Figma design.
+
+2. **Add a travel video**: Choose and add any suitable travel video to the video placeholder as indicated in the Figma design.
+
+3. **Follow GitFlow principles**: Create feature branches for each component or feature according to GitFlow practices.
+
+4. **Add a professional README file**: Update the README file with project details.
+
+5. **Record a Loom video**: After completing the project, record a Loom video (at least 4 minutes) explaining the main components and design choices in your code. Make sure your face is visible in the recording, as it will be part of the code review.
+
+6. **Deploy the project**: Deploy your project on Render.com and ensure it’s accessible.
+
+7. **Submit your work**: Create a Pull Request with a professional title and description, then submit the project using this [LINK](https://elevatehercohort.com.ng/submission/).
+
+8. **Await code review**: Once submitted, await feedback on your code and make adjustments if necessary.
+
+9. **Merge approved code**: After receiving approval, merge your changes into the development branch.
+
+---
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
 

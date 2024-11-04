@@ -31,19 +31,36 @@ We have provided a Figma design template for your travel website. Please follow 
 
 ### Project Breakdown:
 
-1. **Create a repo on GitHub and name is travel-website**
-2. **Create a development branch and make it the default branch on GitHub**
-3. **Clone the repo to your local repository**
-4. **Open the Figma design**
-5. **Navigate to Hi-Fi Design to view the details of the UI**
-    **NOTE: You are to implement the mobile view ONLY (Mobile First Approach)**
-6. **Implement the Figma design from scratch using your favorite IDE.**
-7. **Make as many commits as you progress in your implementation.**
-8. **Remember to use HTML semantics as much as possible**
-9. **Remember to create feature branches as specified by GitFlow**
-10. **When you are done, create a Pull Request with professional messages and submit the project using this [LINK](https://elevatehercohort.com.ng/submission/)**
-11. **Await your code rerview and make changes where applicable**
-12. **When project is approved, merge into dev branch**
+---
+
+1. **Create a GitHub repository**: Name the repository **travel-website**.
+
+2. **Set up a development branch**: Create a development branch and make it the default branch on GitHub.
+
+3. **Clone the repository**: Clone the repository to your local machine to start development.
+
+4. **Open the Figma design**: Access the Figma file for design reference.
+
+5. **Navigate to Hi-Fi Design**: Review the Hi-Fi design for UI details.  
+   **Note:** Implement **only the mobile view** using a Mobile-First Approach.
+
+6. **Develop the design from scratch**: Use your preferred IDE to implement the Figma design.
+
+7. **Commit frequently**: Make frequent commits as you progress through the implementation.
+
+8. **Use HTML semantics**: Ensure HTML semantic elements are incorporated wherever possible.
+
+9. **Follow GitFlow principles**: Create feature branches for each component or feature as per GitFlow guidelines.
+
+10. **Record a Loom video**: After completing the project, record a Loom video (minimum 4 minutes) explaining the structure and components of your code. Ensure your face is visible in the recording, as this will be reviewed along with the code. The video link should be added to the description section of the Pull Request. Later, you will learn how to add tyhe video link to a README file.
+
+11. **Submit your work**: Create a Pull Request with a professional title and description, then submit the project using this [LINK](https://elevatehercohort.com.ng/submission/).
+
+12. **Await code review**: Wait for feedback on your code and make necessary adjustments based on the review.
+
+13. **Merge approved code**: Once approved, merge your changes into the development branch.
+
+---
 
 *Remember, you have a MAXIMUM of 3 code reviews per project*
 
