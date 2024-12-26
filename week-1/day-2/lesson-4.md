@@ -20,7 +20,7 @@ The Box Model allows developers to:
 ### Box Model Components
 
 <div style="text-align:center;">
-    <img src="https://www.washington.edu/accesscomputing/webd2/student/unit3/images/boxmodel.gif" alt="Box Model Example" style="width:30%;">
+    <img src="../../assets/boxmodel.png" alt="Box Model Example" style="width:30%;">
 </div>
 
 Let's break down the four key components of the CSS Box Model:
