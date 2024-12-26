@@ -1,4 +1,4 @@
-# Lesson 3 - Activity
+# Project: Create an HTML and CSS File
 
 ## Task: Create an HTML and CSS File
 
